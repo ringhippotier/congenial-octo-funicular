@@ -1,0 +1,15 @@
+{
+  "name": "py-random-autotool",
+  "version": "1.0.0",
+  "mode": "random",
+  "http": {
+    "timeout": 15,
+    "retries": 3
+  },
+  "tasks": [
+    "fetch",
+    "process",
+    "report"
+  ],
+  "seed": 20260626
+}

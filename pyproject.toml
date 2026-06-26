@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-random-autotool"
+version = "1.0.0"
+description = "Randomly generated Python CLI automation seed"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Random Seed Generator"}
+]
+dependencies = [
+    "requests>=2.31.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+py-random-autotool = "py_random_autotool.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

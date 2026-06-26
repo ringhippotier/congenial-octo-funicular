@@ -1,0 +1,6 @@
+requests>=2.31.0
+pyyaml>=6.0
+rich>=13.0
+pyotp>=2.8
+beautifulsoup4>=4.12
+lxml>=5.0
